@@ -19,6 +19,8 @@ cd /ErogeHelper/ErogeHelper
 
 Try `dotnet run "path_to_the_game_executable"`
 
+You may use `-le` option to start by LocateEnumator.
+
 ### Publish
 
 - x86_64 
