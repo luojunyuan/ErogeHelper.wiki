@@ -2,7 +2,7 @@ Welcome to the ErogeHelper wiki!
 
 [Build and Publish](https://github.com/ErogeHelper/ErogeHelper/wiki/Build-and-Publish)
 
-### Runtime Enviroment
+### Runtime Enviroment Required
 
 #### Windows 7 SP1
 * .NET Desktop Runtime 6.0.0 ( [x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.0-windows-x64-installer) | [x86](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.0-windows-x86-installer) | [Arm64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.0-windows-arm64-installer) )
