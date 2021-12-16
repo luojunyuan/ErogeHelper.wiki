@@ -35,7 +35,7 @@ dotnet publish -c Release -r win-x64 -o ./bin/Publish/win-x64 --no-self-containe
 dotnet publish -c Release -r win-x86 -o ./bin/Publish/win-x86 --no-self-contained
 ```
 
-Open `x86 Native Tools Command Prompt for VS 20XX`
+Open `x86 Native Tools Command Prompt for VS 20XX` (This is for loading Unidic in x86 process)
 
 ```cmd
 cd path_to\ErogeHelper\bin\Publish\win-x86
