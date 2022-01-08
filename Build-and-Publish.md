@@ -29,7 +29,7 @@ You may use `-le` option to start by LocateEnumator.
 dotnet publish -c Release -r win-x64 -o ./bin/Publish/win-x64 --no-self-contained
 dotnet publish .\Installer\Installer.csproj -c Release -r win-x64 --self-contained -o ./bin/Publish -p:IsPublishable=true
 dotnet publish .\ProcessSelector\ProcessSelector.csproj -c Release -r win-x64 --self-contained -o ./bin/Publish -p:IsPublishable=true
-rm .\bin\Publish\*.jsonrm .\bin\Publish\*.json
+rm .\bin\Publish\*.json
 msbuild .\ErogeHelper.ProcessSelector.WinUI\ErogeHelper.ProcessSelector.WinUI.csproj /t:Publish /p:Configuration=Release /p:RuntimeIdentifier=win10-x64 /p:Platform=x64 /p:SelfContained=false /p:PublishDir=../bin/Publish/win-x64 /p:IsPublishable=true
 ```
 
