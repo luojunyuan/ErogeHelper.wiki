@@ -23,12 +23,13 @@ You may use `-le` option to start by LocateEnumator.
 
 ### Publish
 
+clean pdb files by using `ls * -include *.pdb -recurse | rm`
+
 - x86_64 
 
 ```
 dotnet publish -c Release -r win-x64 -o ./bin/Publish/win-x64 --no-self-contained
 msbuild .\ErogeHelper.ProcessSelector.WinUI\ErogeHelper.ProcessSelector.WinUI.csproj /t:Publish /p:Configuration=Release /p:RuntimeIdentifier=win10-x64 /p:Platform=x64 /p:SelfContained=false /p:PublishDir=../bin/Publish/win-x64 /p:IsPublishable=true
-ls * -include *.pdb -recurse | rm
 ```
 
 - x86_32 
