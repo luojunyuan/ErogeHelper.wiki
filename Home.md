@@ -18,5 +18,8 @@ Install [VS Remote Debugger](https://docs.microsoft.com/en-us/visualstudio/debug
 * Segoe fonts v1710 ( [蓝奏云](https://www.lanzouj.com/iLVgtq82h1e) )
 
 
-#### Windows 10 & 11
+#### Windows 10
+* .NET Desktop Runtime 6.0.0 ( [x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.0-windows-x64-installer) | [x86](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.0-windows-x86-installer) | [Arm64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.0-windows-arm64-installer) )
+
+#### Windows 10 1903 above & Windows 11
 * .NET Desktop Runtime 6.0.0 ( [x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.0-windows-x64-installer) | [x86](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.0-windows-x86-installer) | [Arm64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.0-windows-arm64-installer) )
