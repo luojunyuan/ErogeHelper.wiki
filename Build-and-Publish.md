@@ -21,6 +21,13 @@ Try `dotnet run "path_to_the_game_executable"`
 
 You may use `-le` option to start by LocateEnumator.
 
+### Remote Debug
+
+Setting build path in ErogeHelper.csproj `<OutputPath>\\192.168.x.x\Dictionary</OutputPath>`
+
+Install [VS Remote Debugger](https://docs.microsoft.com/en-us/visualstudio/debugger/remote-debugging?view=vs-2022) on target machine
+
+
 ### Publish
 
 clean pdb files by using `ls * -include *.pdb -recurse | rm`
