@@ -1,11 +1,5 @@
 ### [Build and Publish](https://github.com/ErogeHelper/ErogeHelper/wiki/Build-and-Publish)
 
-### Remote Debug
-
-Setting build path in ErogeHelper.csproj `<OutputPath>\\192.168.x.x\Dictionary</OutputPath>`
-
-Install [VS Remote Debugger](https://docs.microsoft.com/en-us/visualstudio/debugger/remote-debugging?view=vs-2022) on target machine
-
 ### Runtime Enviroment Required
 
 #### Windows 7 SP1
