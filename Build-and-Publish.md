@@ -44,7 +44,7 @@ msbuild .\ErogeHelper.ProcessSelector.WinUI\ErogeHelper.ProcessSelector.WinUI.cs
 ```
 dotnet publish -c Release -r win-x86 -o ./bin/Publish/win-x86 --no-self-contained
 msbuild .\ErogeHelper.ProcessSelector.WinUI\ErogeHelper.ProcessSelector.WinUI.csproj /t:Publish /p:Configuration=Release /p:RuntimeIdentifier=win10-x86 /p:Platform=x86 /p:SelfContained=false /p:PublishDir=../bin/Publish/win-x86 /p:IsPublishable=true
-cd path_to\ErogeHelper\bin\Publish\win-x86
+cd .\bin\Publish\win-x86
 editbin /largeaddressaware ErogeHelper.exe
 ```
 
