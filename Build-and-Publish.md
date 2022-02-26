@@ -43,11 +43,7 @@ msbuild .\ErogeHelper.ProcessSelector.WinUI\ErogeHelper.ProcessSelector.WinUI.cs
 
 ```
 dotnet publish -c Release -r win-x86 -o ./bin/Publish/win-x86 --no-self-contained
-```
-
-Open `x86 Native Tools Command Prompt for VS 20XX` (This is for loading Unidic in x86 process)
-
-```cmd
+msbuild .\ErogeHelper.ProcessSelector.WinUI\ErogeHelper.ProcessSelector.WinUI.csproj /t:Publish /p:Configuration=Release /p:RuntimeIdentifier=win10-x86 /p:Platform=x86 /p:SelfContained=false /p:PublishDir=../bin/Publish/win-x86 /p:IsPublishable=true
 cd path_to\ErogeHelper\bin\Publish\win-x86
 editbin /largeaddressaware ErogeHelper.exe
 ```
@@ -56,6 +52,7 @@ editbin /largeaddressaware ErogeHelper.exe
 
 ```
 dotnet publish -c Release -r win-arm64 -o ./bin/Publish/win-arm64 --no-self-contained
+msbuild .\ErogeHelper.ProcessSelector.WinUI\ErogeHelper.ProcessSelector.WinUI.csproj /t:Publish /p:Configuration=Release /p:RuntimeIdentifier=win10-arm64 /p:Platform=arm64 /p:SelfContained=false /p:PublishDir=../bin/Publish/win-arm64 /p:IsPublishable=true
 rm .\bin\Publish\win-arm64\ErogeHelper.ShellMenuHandler.dll
 rm .\bin\Publish\win-arm64\ErogeHelper.ShellMenuHandler.pdb
 dotnet publish .\ErogeHelper.ShellMenuHandler\ErogeHelper.ShellMenuHandler.csproj -c Release -r win-x64 -o ./bin/Publish/win-arm64 --self-contained
