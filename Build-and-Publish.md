@@ -1,20 +1,5 @@
 ### How to build
 
-#### IDE
-
-Use VS2022 or Rider to clone `https://github.com/Eroge-Helper/ErogeHelper` down.
-
-Fill the command parameters in ErogeHelper's properties like `"D:\Ra-se-n\C' - can't live without you\c.exe" /le` and press F5 to run.
-
-one is full path of game, '/le' or '-le' to start by Locate Emulator
-
-#### dotnet6 CLI
-
-```
-git clone https://github.com/ErogeHelper/ErogeHelper/
-cd /ErogeHelper/ErogeHelper
-```
-
 Try `dotnet run "path_to_the_game_executable"`
 
 You may use `-le` option to start by Locate Emulator.
